@@ -1,0 +1,3 @@
+order_id,customer_id,product,amount
+2,102,Laptop,60000   # Updated amount
+4,104,Headphones,2000
